@@ -18,8 +18,8 @@ double e(double x){
 	 	ofstream file("Phy.dat");
 	 	for (double i=0;i<=10;i=i+0.1){
 	 	file<<i<<" "<<exp(i)<<endl;
-	 	cout<<i<<" "<<exp(i)<<endl;
 	 	}
+		file.close();
 	return 0; }
 	 
 	 
