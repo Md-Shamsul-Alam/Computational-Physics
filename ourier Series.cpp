@@ -7,7 +7,7 @@ const double pi = acos(-1.0);
 
 double f(int n,double x) {
     double sum = 0.0;
-    for (int i = 1; i<n; i++) {
+    for (int i = 1; i<=n; i++) {
         sum = sum + cos(2 * i * x) / ((2 * i )*(2*i)- 1);
     }
     return 0.5 + sin(x) / 2.0 - sum;
